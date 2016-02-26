@@ -1,6 +1,4 @@
-# History
-
-## History of Legend of the Green Dragon
+# History of Legend of the Green Dragon
 Legend of the Green Dragon started as a personal project of Eric Stevens' (MightyE) in early 2002, receiving some help from close friends. The game started as a remake of Set Robinson's Pascal powered Legend of the Red Dragon, and still has a lot of similarities between the two in gameplay. It was not until May 2003 that the original source (0.9) was released to Source Forge. Just a month later, Slashdot posted an article titled *"Classic BBS 'Door Games' Reborn"* and featured Legend of the Green Dragon as a new game which drew attention to the game. In late 2003, JT Traub (Kendaer) began to assist Eric Stevens with the progression of the core, and correcting many design flaws that were in place. Just at the beginning of 2004, DragonPrime was created by Talisman, to further the development of LotGD's core and provide support for those looking to make their own server.
 
 ### Eric Stevens' recall
