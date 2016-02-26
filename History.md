@@ -5,6 +5,7 @@ Legend of the Green Dragon started as a personal project of Eric Stevens' (Might
 
 ### Eric Stevens' recall
 *As cited from the [DragonPrime Forums](http://dragonprime.net/index.php?topic=1928.msg17858#msg17858)*
+
 I started Legend of the Green Dragon as a personal project about this time in 2002. The earliest code gave birth to the layout that's now known as the "classic" skin (why else do you think I keep that ugly thing around?). In order to work on a game, well, you have to have a layout, and I wasn't very concerned with appearances so much as I was concerned with functionality. So clearly something quick and dirty was in order.
 
 Over the next 6 months, I brought the game up to a point I considered usable level, and introduced it to friends and acquaintances. That was October 2002. They helped me bring it up to what I considered "0.9" status by assisting with the creature editor, bug finding, and the like.
@@ -33,6 +34,7 @@ Thanks to JT, thanks to JCP, thanks to Saucy, thanks to the rest of the LoGD sta
 
 ### JT Traub's recall
 *As cited from the [DragonPrime Forums](http://dragonprime.net/index.php?topic=1928.msg17863#msg17863)*
+
 Hehe.. just from my side of it,
 
 I started playing with the logd code at 0.9.6 when someone on my LJ friends list pointed me at it.
