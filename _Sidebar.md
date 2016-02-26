@@ -1,0 +1,1 @@
+![LotGD Logo](http://lotgd.net/images/logindragon.gif)
