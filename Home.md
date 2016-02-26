@@ -2,7 +2,7 @@
 Welcome to the GitHub hosted wiki for Legend of the Green Dragon source! Our collective goal strives to make the source user friendly, providing as much information and details about the source as possible. Anyone is allowed to edit the wiki and provide subject matter, as long as they follow the [Open Code of Conduct](./#) and have an account on GitHub. Anything found in the [DragonPrime Forums](http://dragonprime.net/index.php?action=forum) as a suggestion for this wiki will also be added in as discovered and deemed fit to include. It is heavily suggested to create an account there as well, just in case.
 
 ## General Topics
-- [History of Legend of the Green Dragon](./History)
+- [History of Legend of the Green Dragon](./History#History-of-the-Legend-of-the-Green-Dragon)
 - [History of DragonPrime](./#)
 
 ## Community
