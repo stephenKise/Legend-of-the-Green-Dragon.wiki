@@ -48,3 +48,16 @@ While eric credits me with making him a better programmer, it goes both ways.. H
 Hell, I'm just proud to be part of this entire community because the passion for the game and the creativity I've seen here, even if all of it's not useful in the core itself, make this a thriving, growing, and changing community.
 
 Thank you all.
+
+# History of DragonPrime
+In the early days of Legend of the Green Dragon (LotGD), there were a few coders who got into customizing the core and releasing their revisions to the SourceForge page. As is often the case, some bad apples discovered LotGD and it didn't take too long before some of them started taking credit for other people's work. Others chose to ignore the opensource aspect of the project and the GPL license. When policing these plagiarists, the source was removed from SourceForge, leaving no way of sharing the further development of LotGD; a vital aspect of the community.
+
+Strider (admin of the now defunct Legendgard server) had expressed to Talisman his concerns of wanting to keep the further development public and host third party additions, without the plagiarism that had existed before. The two settled on agreements to establish an independent support forum, DragonPrime, on February 14th, 2004.
+
+Initially DragonPrime was a place for hardcore coders - those who were comfortable working in PHP and MySQL, and very capable of making all the manual edits to core files in order to get their modifications working. There was no installation script, and no module system for the game back then. Their focus was in providing mutual coding support and making sure that credit of works were not stolen. Through persistent monitoring and maintenance of ethics, DragonPrime won over Eric Stevens' (MightyE) faith and become "the" place for LotGD modifications, patches and support.
+
+As the game code evolved from version 0.9.7 into the 0.9.8 Pre-Releases, the latest Pre-Release code was available for download on DragonPrime in addition to the SourceForge project page, and DragonPrime provided full blown technical support for the new code.
+
+When Eric Stevens (MightyE) and JT Traub (Kendaer) released their final stable version (1.0.6) and retired from active LotGD core development, DragonPrime become the official repository and download location for the source code. The SourceForge page, although still in existence, is just a shell which points to DragonPrime. Ever since, members of DragonPrime such as Christian Rutsch (XChrisX), Oliver Brendel (Nightborn), and Simon Welsh (kickme) have worked hard to bring new features and improve the performance of the code, forming a group known as the DragonPrime Development Team.
+
+The DragonPrime community continues to provide support to newer game server hosts, and supply a variety of modules for everyone to use. The license has since dropped the GPL and has moved towards a CreativeCommons license, and more advanced servers have sprouted thanks to the further development. Currently the official release sits at 1.1.2 DragonPrime Edition, with 1.2.0 DragonPrime Edition RC4's production being stalled.
