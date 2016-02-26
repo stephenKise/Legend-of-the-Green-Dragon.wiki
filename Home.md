@@ -3,10 +3,11 @@ Welcome to the GitHub hosted wiki for Legend of the Green Dragon source! Our col
 
 ## General Topics
 - [History of Legend of the Green Dragon](./History#history-of-legend-of-the-green-dragon)
-- [History of DragonPrime](./#)
+- [History of DragonPrime](./History#history-of-dragonprime)
 
 ## Community
-- [IRC](./#) - Communicate with developers and players!
+- [DragonPrime IRC](http://cgiirc.blitzed.org/irc.cgi?chan=%23dragonprime) - Communicate with members of DragonPrime
+- [LotGD IRC](http://cgiirc.blitzed.org/irc.cgi?chan=%23greendragon) - Communicate with other players of LotGD
 - [DragonPrime](http://dragonprime.net) - Developer Forum
 
 
