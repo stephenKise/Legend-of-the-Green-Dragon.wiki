@@ -337,7 +337,7 @@ Legend of the Green Dragon contains several core functions. Most are used intern
 ### 1.1.2
 `function addnews(string $text [, string $sprintf_translate1 [, string $sprintf_translate2...], bool $hidefrombio]);`
 
-Passes variables on to [addnews_for_user()](./Core-Function#addnews_for_user) and sets the user as being the current user.
+Passes variables on to [addnews_for_user()](./Core-Functions#addnews_for_user) and sets the user as being the current user.
 ### Current
 `function addnews(string $text, array $options = [])`
 
