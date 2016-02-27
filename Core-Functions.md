@@ -10,7 +10,7 @@ Legend of the Green Dragon contains several core functions. Most are used intern
 - [addnav](./Core-Functions#addnav)
 - [addnav_notl](./Core-Functions#addnav_notl)
 - [addnavheader](./Core-Functions#addnavheader)
-- [[addnews](./#addnews)](./Core-Functions#[addnews](./#addnews))
+- [addnews](./Core-Functions#addnews)
 - [addnews_for_user](./Core-Functions#addnews_for_user)
 - [appendcount](./Core-Functions#appendcount)
 - [appendlink](./Core-Functions#appendlink)
