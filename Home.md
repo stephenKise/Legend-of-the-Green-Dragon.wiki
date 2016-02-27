@@ -10,7 +10,7 @@ Welcome to the GitHub hosted wiki for Legend of the Green Dragon source! Our col
 - [DragonPrime](http://dragonprime.net) - Developer Forum
 
 ## Development
-- [List of Core Functions](./Core-Functions) - All 250+ functions that run LotGD
+- [Documentation of Core Functions](./Core-Functions) - All 250+ functions that run LotGD
 
 ## Game Sites
 - [LotGD.net](http://lotgd.net) - Original Legend of the Green Dragon server
