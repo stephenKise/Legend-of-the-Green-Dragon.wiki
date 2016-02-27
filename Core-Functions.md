@@ -333,8 +333,15 @@ Legend of the Green Dragon contains several core functions. Most are used intern
 
 ## addnavheader
 
-## [addnews](./#addnews)
+## addnews
+### 1.1.2
+`function addnews(string $text [, string $sprintf_translate1 [, string $sprintf_translate2...], bool $hidefrombio]);`
 
+Passes variables on to [addnews_for_user()](./Core-Function#addnews_for_user) and sets the user as being the current user.
+### Current
+`function addnews(string $text, array $options = [])`
+
+Posts a news message (`$text`) for the current user, or the account id stated with `$options['acctid']`. Setting `$options['date']` will change the time of which the news message is posted. Any value passed into `$options` without a key will replace bits in the `$text`.
 ## addnews_for_user
 
 ## appendcount
