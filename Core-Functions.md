@@ -336,7 +336,7 @@ Legend of the Green Dragon contains several core functions. Most are used intern
 
 ## addnews
 ### 1.1.2
-`function addnews(string $text [, string $sprintf_translate1 [, string $sprintf_translate2...], bool $hidefrombio]);`
+`function addnews(string $text [, string $sprintf_translate1 [, string $sprintf_translate2...], bool $hidefrombio])`
 
 Passes variables on to [addnews_for_user()](./Core-Functions#addnews_for_user) and sets the user as being the current user.
 ### Current
@@ -550,6 +550,13 @@ Posts a news message (`$text`) for the current user, or the account id stated wi
 ## get_module_setting
 
 ## get_partner
+### 1.1.2
+`function get_partner($player=false)`
+Returns the name of `marriedto` for the current user if true, or the default setting of bard or maid depending on the current user's sex.
+
+### Current
+`function get_partner(int $player = 0) :string`
+Selects the `marriedto` field from the target player id and will return the name of their marriage partner. This will clean the `marriedto` field if their spouse cannot be found.
 
 ## get_player_basename
 
